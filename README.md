@@ -1,6 +1,6 @@
 # Kutforge
 
-A free, user-friendly Windows video editor with export up to 4K/120fps: no watermark, no subscription. PLEASE MAKE SURE TO READ THE DISCLAIMER. You can find more info about Kutforge's features, known bugs, or future updates on: [Kutforge.com/home](https://sites.google.com/view/kutforge/home)
+A free, user-friendly Windows video editor with export up to 4K/240 fps: no watermark, no subscription. PLEASE MAKE SURE TO READ THE DISCLAIMER. You can find more info about Kutforge's features, known bugs, or future updates on: [Kutforge.com/home](https://sites.google.com/view/kutforge/home)
 
 ## Disclaimer
 
