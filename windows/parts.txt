@@ -1,0 +1,15 @@
+Kutforge itself: PolyForm Noncommercial 1.0.0.
+
+avcodec, avformat, avutil, swresample, swscale (DLLs): FFmpeg 7.1.6 with the repairs made to it
+until 20 December 2026, LGPL 2.1 or later, built without any GPL or nonfree part; dav1d 1.6.0
+(BSD) and zlib are inside avcodec. You may replace these DLLs with your own build. Source:
+https://github.com/FFmpeg/FFmpeg/commit/186ab6ca57c2c0cde23160e25fe0abcd7b61e190 and
+https://github.com/videolan/dav1d/releases/tag/1.6.0. Build script: codecs/build.sh in
+Kutforge's source package.
+
+ffmpeg.exe: a separate program that Kutforge starts for exporting. FFmpeg 6.1.1 with x264,
+x265 and others, GPL 3. It is the unchanged file ffmpeg-win32-x64 of
+https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.1.1. Source of FFmpeg:
+https://github.com/FFmpeg/FFmpeg/releases/tag/n6.1.1
+
+Fonts: Figtree and Caprasimo, SIL Open Font License. Icons: Phosphor, MIT.

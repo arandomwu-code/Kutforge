@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = ["crates/core", "crates/engine", "crates/app", "crates/setup"]
+
+[workspace.package]
+version = "5.5.10"
+edition = "2021"
+license-file = "LICENSE"
+publish = false
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+
+# Tests decode and composite real video: without optimisation they crawl.
+[profile.dev]
+opt-level = 1
+debug = 0
+[profile.dev.package."*"]
+opt-level = 3
