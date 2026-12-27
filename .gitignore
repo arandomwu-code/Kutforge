@@ -1,9 +1,0 @@
-/target/
-/dist/
-/codecs/src_*
-/codecs/out*
-/codecs/build-linux/
-/codecs/build-win/
-/codecs/build-ffmpeg/
-/codecs/*.tgz
-/linux/ca-bundle.crt
